@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* ---------- Confluence colour palette (change colours HERE only) ---------- */
+:root {
+  --warm-white: #faf7f2;       /* page background */
+  --lavender: #e4dcf8;         /* soft borders, hover */
+  --lavender-soft: #f1ecfc;    /* very light panels */
+  --lavender-mid: #67588a;     /* card accent */
+  --violet: #3c226f;           /* main brand colour */
+  --violet-light: #50318a;     /* gradient end */
+  --charcoal: #2f2f3a;         /* main text + dark box */
+  --muted: #3a3845;            /* small grey-purple text */
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, Arial, sans-serif;
+  background: var(--warm-white);
+  color: var(--charcoal);
+  min-height: 100vh;
+}
